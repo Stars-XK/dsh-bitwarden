@@ -60,11 +60,11 @@
       "versions": [
         {
           "version": "0.2.0",
-          "publishTimestamp": 1795510342,
+          "publishTimestamp": 1797133425,
           "source": {
             "type": "git",
             "url": "https://gitee.com/Stars-FX/dsh-bitwarden",
-            "commit": "4d16dd71ebab6cf032faaa0a6fc74958f9c1ae52"
+            "commit": "c414dac9c2ad739fa628a7b9f4f5c56717ec4773"
           },
           "engines": {
             "dsh": ">=0.2.0"
