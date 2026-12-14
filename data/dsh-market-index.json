@@ -59,12 +59,12 @@
       },
       "versions": [
         {
-          "version": "0.2.0",
-          "publishTimestamp": 1797232783,
+          "version": "0.2.1",
+          "publishTimestamp": 1797232908,
           "source": {
             "type": "git",
             "url": "https://gitee.com/Stars-FX/dsh-bitwarden",
-            "commit": "8150e7a74b4b94cfd062e0e36ad89aa450231828"
+            "commit": "0a05a7fb82d3dd2dc439fba82aa5133edf8ec4e1"
           },
           "engines": {
             "dsh": ">=0.2.0"
